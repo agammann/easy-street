@@ -4,6 +4,18 @@
 
 Turn reading you already have into an editable personal course. Upload a PDF, DOCX, or text file, inspect its extraction, choose your modules and assessments, approve the outline, and generate one module at a time.
 
+## Try a course without a key
+
+[Start the downloaded app](#download-and-start) or [build from source](#build-from-source). Open http://127.0.0.1:8000 and leave provider settings empty.
+
+1. Choose **Try the sample chapter**.
+2. Inspect the passages, then **Looks good. Shape my course**.
+3. Keep **Offline demo** selected, choose your counts, and **Preview my outline**.
+4. **Required before generation** — review the outline and assessment placement. Check **I approve this proposed outline and understand this is an offline demo.** Select **Review cost & generate**, verify **$0.00**, then select **Approve & generate**.
+5. When generation finishes, select **Review my course**. You can optionally inspect **Show source**, edit a section or use **Export course** to save **Learner HTML**. Close the source dialog before exporting.
+
+The demo uses prewritten content for the included original garden chapter. It demonstrates the workflow, not live model quality. Your own material can be uploaded and outlined locally without a key; provider generation needs your key.
+
 ![An open book becomes a road through colorful hills](frontend/public/learning-road.png)
 
 Easy Street is free, MIT-licensed software that runs on your computer. **Bring your own OpenAI or Nebius Token Factory API key and pay the selected provider directly for live generation.** OpenAI remains the default for normal installations. The included offline demo needs no key.
@@ -46,16 +58,6 @@ python3.12 launch.py
 ```
 
 If `python3.12` is unavailable but `python3 --version` reports 3.12, use `python3`. Open a new terminal after installing Python if its command is not found. No PowerShell activation script or execution-policy change is needed. The launcher supports `--no-browser` and `--setup-only`.
-
-### Try a course without a key
-
-1. Choose **Try the sample chapter**.
-2. Inspect the passages, then **Looks good. Shape my course**.
-3. Keep **Offline demo** selected, choose your counts, and **Preview my outline**.
-4. Review module coverage and assessment placement. Approve the outline and review the **$0.00** estimate before generating.
-5. Review the completed course, try **Show source**, edit a section, and export learner HTML or the answer key.
-
-The demo uses prewritten content for the included original garden chapter. It demonstrates the workflow, not live model quality. Your own material can be uploaded and outlined locally without a key; provider generation needs your key.
 
 ### Configure your own provider and budget
 
