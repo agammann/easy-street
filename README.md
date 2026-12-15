@@ -6,6 +6,39 @@ Turn reading you already have into an editable personal course. Upload a PDF, DO
 
 ## Try a course without a key
 
+<details>
+<summary>Take a two-minute saved course · Small Garden Watering · No installation</summary>
+
+**Your goal** is to decide which pots to water in a fictional courtyard and leave a useful note for the next gardener.
+
+**Lesson 1 · Look below the surface**
+
+Dry soil on top can hide moisture. Check about two centimeters down in each pot. If it feels moist, wait and check again later. If it feels dry, water that pot.
+
+**Lesson 2 · Water and record**
+
+Water slowly near the soil so it can soak in. Stop when water starts to flow from the drainage holes. Record the date, soil observation and action for each pot.
+
+**Your turn**
+
+On Monday both pots look dry. At two centimeters, the mint feels moist and the basil feels dry. Write two log entries. Should you repeat the same actions on Tuesday?
+
+<details>
+<summary>Check your work</summary>
+
+- Monday, mint, moist at two centimeters, waited.
+- Monday, basil, dry at two centimeters, watered slowly until drainage began.
+
+Check both pots again on Tuesday. Wind and sunlight can change how fast each pot dries.
+
+</details>
+
+[Read the original chapter](backend/sample/chapter.txt)
+
+</details>
+
+**Try the offline demo in the app**
+
 [Start the downloaded app](#download-and-start) or [build from source](#build-from-source). Open http://127.0.0.1:8000 and leave provider settings empty.
 
 1. Choose **Try the sample chapter**.
