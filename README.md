@@ -41,7 +41,7 @@ Source checks and a separate model review can miss unsupported claims. Read the 
 Download the named **easy-street-…zip** application asset from the [latest release](https://github.com/agammann/easy-street/releases/latest) and extract it into a writable folder. This archive includes the built interface. The GitHub **Source code** archive requires the developer setup below.
 
 1. Install **Python 3.12** from [python.org](https://www.python.org/downloads/). Include the Python launcher on Windows.
-2. Open the extracted `easy-street` folder. On Windows double-click **Easy Street.cmd**. On macOS open **Easy Street.command**, or use the terminal command below. On Linux use the terminal command.
+2. Open the extracted `easy-street` folder. On Windows double-click **Easy Street.cmd**. On macOS open **Easy Street.command**, or use the terminal command below. On Linux, open a terminal in that folder and run `python3.12 launch.py`.
 3. The first run creates a private `.venv` environment and downloads pinned Python dependencies. This setup needs internet access; later starts reuse it.
 4. The app opens at **http://127.0.0.1:8000**. Keep the terminal open while using it. Press **Ctrl+C** there to stop.
 
