@@ -6,6 +6,8 @@ Turn reading you already have into an editable personal course. Upload a PDF, DO
 
 ## Try a course without a key
 
+[Try the interactive browser preview](https://project-demos.alx21.chatgpt.site/easy-street/) using the fictional garden chapter. No installation, model or API key required.
+
 <details>
 <summary>Take a two-minute saved course · Small Garden Watering · No installation</summary>
 
